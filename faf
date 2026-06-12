@@ -1,0 +1,97 @@
+// Exemplo de valores limites
+const tamanhoMinimo = 12; // em pixels
+const tamanhoMaximo = 32; // em pixels
+let tamanhoAtual = 16;    // tamanho inicial
+
+function aumentarFonte() {
+    // Aumenta o tamanho, mas impõe o limite máximo
+    if (tamanhoAtual < tamanhoMaximo) {
+        tamanhoAtual += 2; 
+    }
+    aplicarFonte();
+}
+
+function diminuirFonte() {
+    // Diminui o tamanho, mas impõe o limite mínimo
+    if (tamanhoAtual > tamanhoMinimo) {
+        tamanhoAtual -= 2;
+    }
+    aplicarFonte();
+}
+
+function aplicarFonte() {
+    // Aplica o tamanho ao elemento do seu cartão
+    document.querySelector('.cartao p').style.fontSize = tamanhoAtual + 'px';
+}// Exemplo de valores limites
+const tamanhoMinimo = 12; // em pixels
+const tamanhoMaximo = 32; // em pixels
+let tamanhoAtual = 16;    // tamanho inicial
+
+function aumentarFonte() {
+    // Aumenta o tamanho, mas impõe o limite máximo
+    if (tamanhoAtual < tamanhoMaximo) {
+        tamanhoAtual += 2; 
+    }
+    aplicarFonte();
+}
+
+function diminuirFonte() {
+    // Diminui o tamanho, mas impõe o limite mínimo
+    if (tamanhoAtual > tamanhoMinimo) {
+        tamanhoAtual -= 2;
+    }
+    aplicarFonte();
+}
+
+function aplicarFonte() {
+    // Aplica o tamanho ao elemento do seu cartão
+    document.querySelector('.cartao p').style.fontSize = tamanhoAtual + 'px';
+}// Exemplo de valores limites
+const tamanhoMinimo = 12; // em pixels
+const tamanhoMaximo = 32; // em pixels
+let tamanhoAtual = 16;    // tamanho inicial
+
+function aumentarFonte() {
+    // Aumenta o tamanho, mas impõe o limite máximo
+    if (tamanhoAtual < tamanhoMaximo) {
+        tamanhoAtual += 2; 
+    }
+    aplicarFonte();
+}
+
+function diminuirFonte() {
+    // Diminui o tamanho, mas impõe o limite mínimo
+    if (tamanhoAtual > tamanhoMinimo) {
+        tamanhoAtual -= 2;
+    }
+    aplicarFonte();
+}
+
+function aplicarFonte() {
+    // Aplica o tamanho ao elemento do seu cartão
+    document.querySelector('.cartao p').style.fontSize = tamanhoAtual + 'px';
+}// Exemplo de valores limites
+const tamanhoMinimo = 12; // em pixels
+const tamanhoMaximo = 32; // em pixels
+let tamanhoAtual = 16;    // tamanho inicial
+
+function aumentarFonte() {
+    // Aumenta o tamanho, mas impõe o limite máximo
+    if (tamanhoAtual < tamanhoMaximo) {
+        tamanhoAtual += 2; 
+    }
+    aplicarFonte();
+}
+
+function diminuirFonte() {
+    // Diminui o tamanho, mas impõe o limite mínimo
+    if (tamanhoAtual > tamanhoMinimo) {
+        tamanhoAtual -= 2;
+    }
+    aplicarFonte();
+}
+
+function aplicarFonte() {
+    // Aplica o tamanho ao elemento do seu cartão
+    document.querySelector('.cartao p').style.fontSize = tamanhoAtual + 'px';
+}
